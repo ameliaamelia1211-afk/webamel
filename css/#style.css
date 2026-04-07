@@ -1,0 +1,222 @@
+body {
+    background: #f9f4ef;
+    font-family: 'Poppins', sans-serif;
+    color: #4a3f35;
+    line-height: 1.6;
+}
+
+
+.navbar {
+    background-color: #f6e8d5 !important;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.navbar-brand img {
+    width: 30px;
+    height: auto;
+    margin-right: 8px;
+}
+.galeri-img {
+  width: 100%;
+  height: 250px;     
+  object-fit: cover;}
+  
+.nav-link {
+    font-weight: 500;
+    color: #5c4f45 !important;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #b1875a !important;
+}
+
+
+.section {
+    padding: 40px 0;
+}
+
+
+.section h3 {
+    font-weight: 600;
+    color: #6d5844;
+}
+
+
+.carousel-item img {
+    height: 550px;
+    object-fit: cover;
+    filter: brightness(92%);
+}
+
+.carousel-caption h4 {
+    background: rgba(255, 248, 240, 0.7);
+    padding: 6px 12px;
+    border-radius: 6px;
+    color: #4a3f35;
+}
+
+.carousel-caption p {
+    background: rgba(255, 248, 240, 0.7);
+    padding: 6px 12px;
+    border-radius: 6px;
+    color: #4a3f35;
+}
+
+
+form {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+form label {
+    font-weight: 500;
+    color: #6a5747;
+}
+
+form .form-control,
+form .form-select {
+    border-radius: 8px;
+    border: 1px solid #d8c4b0;
+}
+
+form button {
+    background: #c9a46a !important;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+form button:hover {
+    background: #b68d57 !important;
+}
+
+
+.table {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+}
+
+.table thead {
+    background: #f6e8d5;
+    font-weight: bold;
+}
+
+.table td, .table th {
+    padding: 14px;
+    color: #5a4a3c;
+}
+
+.galeri-img {
+    height: 200px;
+  
+
+}
+
+.box {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+
+footer {
+    background: #f6e8d5;
+    padding: 20px;
+    text-align: center;
+    margin-top: 40px;
+    color: #5c4f45;
+}:root {
+  --sky: #e9f7ff;
+  --accent: #17324d;
+  --muted: #6c6c6c;
+}
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background: #fafafa;
+  color: var(--accent);
+}
+
+
+.navbar {
+  background: white;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.04);
+}
+
+.navbar-brand img {
+  height: 36px;
+  width: auto;
+  margin-right: 8px;
+}
+
+.navbar .nav-link {
+  color: #4b4b4b;
+}
+
+.navbar .nav-link.active {
+  font-weight: 600;
+  color: var(--accent);
+}
+
+
+.section {
+  padding: 48px 12px;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 32px;
+  color: #222;
+}
+
+
+.table-custom {
+  background: white;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.table-custom thead th {
+  border-bottom: 1px solid #e0e0e0;
+  padding: 18px 12px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.table-custom tbody td {
+  padding: 18px 12px;
+  vertical-align: middle;
+  border-bottom: 1px solid #f0f0f0;
+  color: #444;
+}
+
+.table-custom tbody td:first-child {
+  text-align: left;
+  font-weight: 500;
+}
+
+.konten {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+.konten p {
+  text-align: justify;
+}
+
+
+@media (max-width: 575px) {
+  .table-custom thead th,
+  .table-custom tbody td {
+    padding: 12px 8px;
+  }
+}
